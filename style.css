@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+button {
+    padding: 10px 15px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+#useless-paragraph {
+    border: 1px solid #ccc;
+    padding: 10px;
+    background-color: #f4f4f4;
+}
